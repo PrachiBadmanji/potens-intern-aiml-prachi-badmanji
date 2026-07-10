@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+logs/
+data/pdfs/*.pdf
+!data/pdfs/.gitkeep
+.venv/
+venv/
+.DS_Store

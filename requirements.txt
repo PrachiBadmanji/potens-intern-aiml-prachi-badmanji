@@ -1,0 +1,33 @@
+# Core web/UI
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+streamlit==1.41.1
+
+# Vector store
+chromadb==0.5.23
+
+# Embeddings (local, free, offline)
+sentence-transformers==3.3.1
+
+# PDF parsing
+PyMuPDF==1.25.1
+
+# LLM (Google Gemini free tier)
+google-generativeai==0.8.3
+
+# Config
+python-dotenv==1.0.1
+
+# Language detection for multilingual support
+langdetect==1.0.9
+
+# Data validation
+pydantic==2.10.4
+
+# HTTP client used by the Streamlit app to call the FastAPI backend
+requests==2.32.3
+
+# NOTE: These versions were current at the time this project was written.
+# `pip install -r requirements.txt` may need `pip install -U pip` first,
+# and you should feel free to relax pins (remove `==x.y.z`) if you hit
+# resolver conflicts on your platform - review before relying on exact pins.
