@@ -309,3 +309,15 @@ tokenizer — see Limitations.
 | `/contradict` | POST | `{doc1, doc2, topic, top_k?}` → verdict + explanation + citations |
 
 Full interactive documentation is available at `/docs` while the API is running.
+
+## AI Use Log
+
+- **Claude (Sonnet 5)** — Used to design 
+  the full system architecture, generate all source code (FastAPI backend, 
+  PDF ingestion pipeline, paragraph-aware chunking logic, ChromaDB vector 
+  store integration, SentenceTransformers embedding layer, Gemini API client, 
+  language detection/translation module, /ask and /contradict service logic, 
+  Streamlit UI, CLI ingestion script), write and structure this README 
+  (setup, architecture, chunking strategy, design decisions, limitations, 
+  future improvements), and get step-by-step guidance on Git/GitHub 
+  initialization, staged commits, and repository setup for submission.
